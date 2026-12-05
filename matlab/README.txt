@@ -63,3 +63,16 @@ ADDED LATER (figure numbers now match the report)
   fig19_timing_ice_prediction.m Figure 19  warmest point, ice-free season, whole-year prediction
   helpers: model_split.m, model_zones.m, model_nearby.m, cv_ols.m, best_break.m,
            binned.m, r2_shares.m, commas.m
+  fig20_lapse_rates.m           Figure 20  lake cooling per km by 5 degree zone vs the air's
+                                dry, standard and moist adiabatic lapse rates
+                                (needs only downloads/zone_continent_equations.csv)
+
+ADDED FOR THE PRESENTATION (EESC33)
+  fig00_opening_maps.m          slides 1-2  Washington-Toronto and Hong Kong-Shanghai maps with the 33 N line
+                                (needs only coast.csv)
+  fig21_hemisphere_summary.m    Figure 21  lake counts and fitted effects, north (July) vs south (January)
+  fig22_literature.m            Figure 22  this study vs Livingstone, Layden and Bachmann
+                                (published values typed in from the papers)
+  fig24_era5_air.m              Figure 24  lake vs ERA5 air temperature, lag by depth (backup, preliminary)
+                                needs year.mat and the ERA5 file: see ../era5/README.md
+  The graphs as shown in the presentation are in figures/presentation.
